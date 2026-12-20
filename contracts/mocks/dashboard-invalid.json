@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "dashboard_id": "8f556a2a-229b-4493-89f4-b23d04acbf02",
+  "config_revision": 1,
+  "title": "Developer desk",
+  "theme": "high_contrast_dark",
+  "preferred_columns": 5,
+  "github_repository": {
+    "owner": "demo-owner",
+    "name": "demo-repo"
+  },
+  "widgets": [
+    {
+      "id": "cpu",
+      "kind": "cpu_usage",
+      "label": "CPU"
+    },
+    {
+      "id": "ram",
+      "kind": "memory_usage",
+      "label": "RAM"
+    },
+    {
+      "id": "repo",
+      "kind": "github_repository",
+      "label": "Repository"
+    },
+    {
+      "id": "commits",
+      "kind": "github_recent_commits",
+      "label": "Latest commits"
+    }
+  ]
+}
